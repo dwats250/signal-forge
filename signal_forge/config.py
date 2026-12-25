@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-FMP_API_KEY = "6ighJDJXhH7ltRcESGb2TInvg6T8Ke81"
+FMP_API_KEY = None
 
 USE_OPENWOLF = False
 
